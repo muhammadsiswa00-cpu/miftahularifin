@@ -1,0 +1,513 @@
+{
+    "identitas": {
+        "nama_pesantren": "YAYASAN",
+        "nama_arab": "معهد مفتاح العارفين",
+        "singkatan": "MIFTAHUL ARIFIN",
+        "lokasi_singkat": "Patokan • Bantaran • Probolinggo",
+        "tagline": "Membentuk Generasi Rabbani & Berakhlak, Unggul di Era Global.",
+        "sub_tagline": "Patokan, Bantaran, Kab. Probolinggo - Jawa Timur",
+        "deskripsi": "Memadukan kemurnian tradisi keilmuan Islam Salaf (Kajian Kitab Kuning & Tahfidzul Qur'an) dengan kecakapan intelektual, kemandirian, dan kepemimpinan modern.",
+        "alamat": "Desa Patokan, Kecamatan Bantaran, Kabupaten Probolinggo, Jawa Timur 67261",
+        "whatsapp_1": "+62 821-4123-4567",
+        "whatsapp_2": "+62 857-3321-7890",
+        "email": "info@miftahularifin-bantaran.ponpes.id",
+        "video_youtube_id": "https://vt.tiktok.com/ZSsBnXhy2/",
+        "video_title": "Video Profil PP Miftahul Arifin Patokan",
+        "default_city": "probolinggo_kab",
+        "bg_hero": "images/gedung-pesantren.jpg",
+        "logo": "uploads/site/logo_1795777433_872.png",
+        "video_url": "https://vt.tiktok.com/ZSsS2UtnD/",
+        "link_tiktok": "https://vt.tiktok.com/ZSsS2UtnD/",
+        "link_ig": "",
+        "link_fb": "",
+        "tiktok": "https://vt.tiktok.com/ZSsS2UtnD/",
+        "instagram": "",
+        "facebook": "",
+        "video_platform": "tiktok",
+        "video_id": "7407850437166075142",
+        "video_embed_url": "https://www.tiktok.com/player/v1/7407850437166075142?music_info=1&description=1"
+    },
+    "statistik": {
+        "total_santri": "450+",
+        "total_asatidz": "35+",
+        "sanad": "100%",
+        "layanan": "24 Jam"
+    },
+    "profil": {
+        "visi": "Terwujudnya Generasi Muslim yang Tafaqquh Fiddin, Berakhlakul Karimah, Mandiri, dan Bermanfaat bagi Umat serta Bangsa.",
+        "panca_jiwa": [
+            "Keikhlasan",
+            "Kesederhanaan",
+            "Kemandirian",
+            "Ukhuwah Islamiyah",
+            "Bebas & Bertanggung Jawab"
+        ],
+        "misi": [
+            "Menyelenggarakan pendidikan kepesantrenan berbasis kitab kuning (kutubut turats) dan Tahfidzul Qur'an dengan sanad yang mu'tabar.",
+            "Membudayakan keteladanan akhlakul karimah para Salafus Sholih dalam tata pergaulan, ibadah fardhu & sunnah secara berjamaah.",
+            "Mengintegrasikan kurikulum agama dengan pendidikan formal dan keterampilan hidup (life skills) agar santri berdaya saing di era modern.",
+            "Menanamkan jiwa kepemimpinan, kepedulian sosial kemasyarakatan, serta semangat Hubbul Wathan Minal Iman (Cinta Tanah Air)."
+        ],
+        "struktur_lembaga": {
+            "pengasuh": {
+                "jabatan": "Pengasuh Pondok Pesantren",
+                "nama": "KH. Pengasuh Miftahul Arifin",
+                "foto": "uploads/struktur/pengasuh_1795523181_718.png",
+                "tugas": "Pimpinan tertinggi, pengasuh spiritual santri, dan penentu kebijakan pondok pesantren."
+            },
+            "wakil_pengasuh": {
+                "jabatan": "Wakil Pengasuh Pondok Pesantren",
+                "nama": "Kiai / Ustadz Wakil Pengasuh",
+                "foto": "images/avatar-wakil.svg",
+                "tugas": "Mendampingi pengasuh, mengoordinasikan bidang kepesantrenan dan seluruh unit pendidikan."
+            },
+            "kepala_smp": {
+                "jabatan": "Kepala Sekolah SMP",
+                "nama": "Kepala Sekolah SMP Terpadu, S.Pd.",
+                "foto": "images/avatar-guru-putra.svg",
+                "tugas": "Penanggung jawab manajemen kurikulum nasional dan pembinaan kesiswaan tingkat SMP."
+            },
+            "kepala_sma": {
+                "jabatan": "Kepala Sekolah SMA",
+                "nama": "Kepala Sekolah SMA Terpadu, M.Pd.",
+                "foto": "images/avatar-guru-putra.svg",
+                "tugas": "Penanggung jawab manajemen akademik SMA, peminatan siswa, dan persiapan kelulusan/kampus."
+            },
+            "dewan_guru": [
+                {
+                    "kategori": "Dewan Guru SMP Terpadu",
+                    "desc": "Bapak/Ibu Dewan Guru pengampu mata pelajaran kurikulum nasional & ekstrakurikuler SMP.",
+                    "icon": "fas fa-school",
+                    "anggota": "Guru IPA, Matematika, Bahasa Indonesia, Bahasa Inggris, PAI, IPS, PKn, PJOK"
+                },
+                {
+                    "kategori": "Dewan Guru SMA Terpadu",
+                    "desc": "Bapak/Ibu Dewan Guru pengampu peminatan Saintek, Soshum, serta pembimbing olimpiade dan PTN.",
+                    "icon": "fas fa-graduation-cap",
+                    "anggota": "Guru Biologi, Fisika, Kimia, Ekonomi, Sosiologi, Bahasa Asing, Informatika"
+                },
+                {
+                    "kategori": "Dewan Asatidz Madrasah Diniyah",
+                    "desc": "Para Asatidz pengampu kajian kitab salaf, gramatika nahwu-shorof, dan tahfidzul qur'an.",
+                    "icon": "fas fa-quran",
+                    "anggota": "Asatidz Jenjang Ula A/B, Wustho A/B/Reguler, Ulya, & Pembina Sorogan"
+                }
+            ],
+            "guru_list": [
+                {
+                    "id": "guru-1",
+                    "nama": "EDI SURYANTO S.PD.I",
+                    "jabatan": "Kepala Sekolah",
+                    "kategori": "SMP",
+                    "foto": "images/avatar-guru-putra.svg",
+                    "password": "kelpala smp",
+                    "pendidikan": "S1 Pendidikan Agama Islam"
+                },
+                {
+                    "id": "guru-2",
+                    "nama": "Ustadzah Siti Fatimah, S.Pd.",
+                    "jabatan": "Guru Matematika & IPA",
+                    "kategori": "SMP",
+                    "foto": "images/avatar-guru-putri.svg",
+                    "password": "guru123",
+                    "pendidikan": "S1 Pendidikan Matematika & IPA"
+                },
+                {
+                    "id": "guru-3",
+                    "nama": "Ustadz Ahmad Fauzi, S.Kom.",
+                    "jabatan": "Guru Informatika & Bahasa Inggris",
+                    "kategori": "SMP",
+                    "foto": "images/avatar-guru-putra.svg",
+                    "password": "guru123",
+                    "pendidikan": "S1 Teknik Informatika & Komputer"
+                },
+                {
+                    "id": "guru-4",
+                    "nama": "SODIQUL ANWAR, S.Pd",
+                    "jabatan": "Kepala Sekolah",
+                    "kategori": "SMA",
+                    "foto": "images/avatar-guru-putra.svg",
+                    "password": "guru123",
+                    "pendidikan": "Sarjana pendidikan"
+                },
+                {
+                    "id": "guru-5",
+                    "nama": "Ustadzah Dra. Hj. Maryam",
+                    "jabatan": "Guru Bahasa & Sastra Indonesia",
+                    "kategori": "SMA",
+                    "foto": "images/avatar-guru-putri.svg",
+                    "password": "guru123",
+                    "pendidikan": "S1 Pendidikan Bahasa & Sastra"
+                },
+                {
+                    "id": "guru-6",
+                    "nama": "Ustadz Moch. Ridwan, M.Si.",
+                    "jabatan": "Guru Fisika, Kimia & Riset",
+                    "kategori": "SMA",
+                    "foto": "images/avatar-guru-putra.svg",
+                    "password": "guru123",
+                    "pendidikan": "S2 Sains & Fisika Terapan"
+                },
+                {
+                    "id": "guru-7",
+                    "nama": "Ustadz Hasan Basri, S.Ud.",
+                    "jabatan": "Asatidz Nahwu-Shorof & I'rab",
+                    "kategori": "Madin",
+                    "foto": "images/avatar-guru-putra.svg",
+                    "password": "guru123",
+                    "pendidikan": "S1 Ushuluddin & Bahasa Arab"
+                },
+                {
+                    "id": "guru-8",
+                    "nama": "Ustadz Mahmud Al-Hafidz",
+                    "jabatan": "Asatidz Tahfidz & Sorogan Kitab",
+                    "kategori": "Madin",
+                    "foto": "images/avatar-guru-putra.svg",
+                    "password": "guru123",
+                    "pendidikan": "Ma'had Aly Tahfidz 30 Juz"
+                },
+                {
+                    "id": "guru-9",
+                    "nama": "Ustadzah Nurul Hidayah, Lc.",
+                    "jabatan": "Asatidzah Fiqih Wanita & Hadits",
+                    "kategori": "Madin",
+                    "foto": "images/avatar-guru-putri.svg",
+                    "password": "guru123",
+                    "pendidikan": "S1 Syariah & Studi Islam (Lc.)"
+                }
+            ]
+        },
+        "pendidikan": {
+            "formal": [
+                {
+                    "id": "smp",
+                    "nama": "SMP Miftahul Arifin",
+                    "jenjang": "Pendidikan Menengah Pertama (Formal)",
+                    "logo": "uploads/site/logo_smp_1795791274_712.png",
+                    "deskripsi": "Sekolah Menengah Pertama (SMP) formal terakreditasi di bawah naungan Kemendikbudristek yang memadukan Kurikulum Merdeka nasional dengan nilai-nilai kepesantrenan, tahfidzul qur'an, dan pembinaan akhlak mulia.",
+                    "kurikulum": "Kurikulum Merdeka Terintegrasi Pesantren",
+                    "akreditasi": "Terakreditasi",
+                    "fasilitas": "Laboratorium Komputer, Perpustakaan, Ruang Kelas Multimedia, Asrama Santri Terpadu",
+                    "keunggulan": "Lulusan menguasai kompetensi akademik sains umum sekaligus hafal Al-Qur'an dan dasar tata bahasa Arab (Nahwu Shorof)."
+                },
+                {
+                    "id": "sma",
+                    "nama": "SMA Miftahul Arifin",
+                    "jenjang": "Pendidikan Menengah Atas (Formal)",
+                    "logo": "uploads/site/logo_sma_1795777822_151.png",
+                    "deskripsi": "Sekolah Menengah Atas (SMA) formal dengan jurusan IPA dan IPS terpadu, berfokus mencetak intelektual muslim berwawasan global yang unggul dalam ilmu pengetahuan dan teguh memegang syariat Islam.",
+                    "kurikulum": "Kurikulum Nasional (Kemendikbud) Berbasis Karakter & Riset",
+                    "akreditasi": "Terakreditasi",
+                    "fasilitas": "Lab IPA Terpadu, Laboratorium Komputer & Bahasa, Sarana Kewirausahaan Santri",
+                    "keunggulan": "Bimbingan intensif persiapan masuk Perguruan Tinggi Negeri (PTN) dan seleksi beasiswa ke Universitas Timur Tengah (Al-Azhar Mesir, Maroko, Yaman)."
+                }
+            ],
+            "non_formal": [
+                {
+                    "id": "madin",
+                    "nama": "Madrasah Diniyah (MADIN) Takmiliyah",
+                    "jenjang": "Pendidikan Keagamaan Islam Non-Formal",
+                    "logo": "uploads/site/logo_madin_1795777822_437.png",
+                    "deskripsi": "Pendidikan salafiyah berjenjang klasik yang menjadi ruh utama pesantren. Mengkaji kitab-kitab muktabarah karya ulama Ahlussunnah wal Jama'ah dari tingkat dasar (Ula), menengah (Wustho), hingga tingkat tinggi (Ulya).",
+                    "kurikulum": "Kurikulum Salafiyah Pesantren (Kemenag RI)",
+                    "jenjang_kelas": "Madin Ula (Kelas 1 - 3), Madin Wustho (Kelas 1 - 3), Madin Ulya (Kelas 1 - 2)",
+                    "kitab_inti": "Al-Ajurrumiyyah, Al-Amtsilah At-Tashrifiyyah, Al-Imrithi, Alfiyah Ibnu Malik, Fathul Qorib Al-Mujib, Fathul Mu'in",
+                    "keunggulan": "Pembelajaran intensif dengan metode Sorogan, Bandongan, dan Musyawarah Bahtsul Masa'il Fiqhiyyah."
+                }
+            ],
+            "ekstrakurikuler": [
+                {
+                    "id": "karate",
+                    "nama": "Karate-Do (Seni Bela Diri Santri)",
+                    "kategori": "Olahraga & Seni Bela Diri",
+                    "logo": "images/ekskul-karate.svg",
+                    "deskripsi": "Membentuk ketahanan fisik santri yang prima, melatih disiplin mental yang tangguh, teknik perlindungan diri, serta menumbuhkan jiwa sportivitas dan kesatria yang berakhlakul karimah.",
+                    "jadwal": "Selasa & Jumat (Sore Pukul 15.30 - 17.00 WIB)",
+                    "pembina": "Instruktur Sabuk Hitam Bersertifikat FORKI"
+                },
+                {
+                    "id": "hadroh",
+                    "nama": "Seni Hadroh & Sholawat Al-Banjari",
+                    "kategori": "Seni Musik Tradisional Islam",
+                    "logo": "images/ekskul-hadroh.svg",
+                    "deskripsi": "Wadah pengembangan talenta musikalitas santri dalam seni tabuhan terbang rebana al-banjari, seni olah vokal qasidah sholawat, dan media dakwah syiar mahabbah kepada Nabi Muhammad SAW.",
+                    "jadwal": "Kamis Malam & Ahad (Pukul 19.30 - 21.00 WIB)",
+                    "pembina": "Ustadz Pembina Seni Hadroh Santri Miftahul Arifin"
+                }
+            ]
+        }
+    },
+    "informasi": {
+        "sejarah": {
+            "judul": "Sejarah Berdirinya Pondok Pesantren Miftahul Arifin",
+            "paragraf1": "Pondok Pesantren Miftahul Arifin didirikan di Desa Patokan, Kecamatan Bantaran, Kabupaten Probolinggo dengan niat ikhlas untuk menebarkan ilmu syariat Islam dan mengentaskan kebodohan di tengah masyarakat pedesaan.",
+            "paragraf2": "Bermula dari sebuah majelis ta'lim dan pengajian kitab kuning sederhana di surau/musholla desa yang dirintis oleh para masyayikh pendahulu. Berkat ketekunan, keikhlasan, dan keberkahan doa para alim ulama, jumlah santri yang datang menuntut ilmu semakin bertambah pesat, baik dari wilayah Bantaran, Probolinggo raya, hingga berbagai penjuru Jawa Timur dan sekitarnya.",
+            "kutipan": "Miftahul Arifin bermakna 'Kunci Pembuka bagi Orang-orang yang Bijaksana / Ma'rifat'. Lembaga ini diikhtiarkan sebagai pintu pembuka hidayah ilmu, adab, dan kemuliaan akhlak bagi setiap penuntut ilmu.",
+            "tonggak": [
+                "Perintisan Halaqah Pengajian Kitab Kuning",
+                "Pendirian Asrama Santri & Masjid Jami'",
+                "Integrasi Madrasah Diniyah Takmiliyah",
+                "Pembukaan Program Tahfidzul Qur'an"
+            ]
+        },
+        "santri": {
+            "deskripsi": "Keseharian santri dipenuhi dengan kedisiplinan ibadah, sorogan kitab kuning, muroja'ah hafalan Qur'an, serta pembinaan karakter mandiri selama 24 jam.",
+            "jadwal_pagi": [
+                "03.30: Bangun, Qiyamul Lail & Mandi",
+                "04.15: Sholat Subuh Berjamaah & Wirid",
+                "05.00: Sorogan Al-Qur'an & Kitab Salaf",
+                "06.30: Sarapan & Persiapan Madrasah/Sekolah",
+                "07.00 - 11.30: Kegiatan Belajar Mengajar (KBM)"
+            ],
+            "jadwal_siang": [
+                "11.45: Sholat Dzuhur Berjamaah",
+                "12.30: Istirahat Siang (Qoilulah) / Makan",
+                "14.45: Sholat Ashar Berjamaah",
+                "15.30: Madrasah Diniyah & Kajian Nahwu/Shorof",
+                "16.45: Olahraga, Mandi, & Bersih Lingkungan"
+            ],
+            "jadwal_malam": [
+                "17.45: Sholat Maghrib & Dzikir Bersama",
+                "18.30: Setoran Tahfidz & Pengajian Bandongan",
+                "19.30: Sholat Isya Berjamaah & Makan Malam",
+                "20.15: Mudzakarah / Musyawarah Kitab Kuning",
+                "22.00: Apel Malam, Istirahat & Tidur Nyenyak"
+            ]
+        },
+        "pengurus": [
+            {
+                "jabatan": "Ketua Pondok (Lurah Santri)",
+                "tugas": "Mengkoordinasikan seluruh divisi kepengurusan putra & putri serta bertanggung jawab langsung kepada Pengasuh.",
+                "icon": "fas fa-user-tie"
+            },
+            {
+                "jabatan": "Sekretariat & Administrasi",
+                "tugas": "Pengarsipan data santri, surat menyurat resmi, buku induk perizinan, dan pendataan alumni.",
+                "icon": "fas fa-file-signature"
+            },
+            {
+                "jabatan": "Biro Keamanan (Kamtib)",
+                "tugas": "Menjaga kedisiplinan santri, patroli jam malam, pengawasan gerbang keluar-masuk, dan penertiban gawai/gadget.",
+                "icon": "fas fa-shield-alt"
+            },
+            {
+                "jabatan": "Biro Ubudiyah & Ibadah",
+                "tugas": "Mengabsen sholat 5 waktu berjamaah, memimpin rotibul haddad, istighotsah, dan pembacaan sholawat burdah.",
+                "icon": "fas fa-praying-hands"
+            },
+            {
+                "jabatan": "Biro Kesehatan (Poskestren)",
+                "tugas": "Pertolongan pertama santri sakit, koordinasi dengan Puskesmas Bantaran, dan pendataan obat-obatan asrama.",
+                "icon": "fas fa-heartbeat"
+            },
+            {
+                "jabatan": "Biro Kebersihan & Lingkungan",
+                "tugas": "Gerakan ro'an akbar Jumat pagi, pemilahan sampah santri, dan keasrian taman pondok pesantren.",
+                "icon": "fas fa-broom"
+            }
+        ],
+        "pendidikan": [
+            {
+                "nama": "Madrasah Diniyah Takmiliyah",
+                "desc": "Jenjang berjenjang meliputi Ula, Wustho, dan Ulya. Materi inti: Nahwu (Jurumiyyah, Imrithi, Alfiyah Ibnu Malik), Shorof (Al-Amtsilah At-Tashrifiyyah), Fiqih (Safinatun Najah, Fathul Qorib, Fathul Mu'in), dan Tauhid.",
+                "metode": "Sorogan, Bandongan, dan Wetonan",
+                "icon": "fas fa-book"
+            },
+            {
+                "nama": "Program Tahfidzul Qur'an",
+                "desc": "Bimbingan menghafal Al-Qur'an 30 Juz secara intensif dengan target mutqin. Dilengkapi dengan pendalaman ilmu Tajwid (Tuhfatul Athfal, Jazariyah), Makhorijul Huruf, serta fashohah bacaan.",
+                "metode": "Setoran harian & muroja'ah berkala berijazah",
+                "icon": "fas fa-quran"
+            },
+            {
+                "nama": "Kajian Turats Salaf & Musyawarah",
+                "desc": "Melatih santri agar mahir membaca kitab gundul (kitab kuning tanpa harakat), memahami kaidah gramatika bahasa Arab, serta mendiskusikan problematika hukum Islam kontemporer (Bahtsul Masa'il).",
+                "metode": "Musyawarah Fiqhiyyah Mingguan Santri Senior",
+                "icon": "fas fa-scroll"
+            },
+            {
+                "nama": "Pendidikan Formal SMP & SMA Terpadu",
+                "desc": "Pendidikan formal terakreditasi kurikulum nasional yang dipadukan harmonis dengan nilai-nilai kepesantrenan. Terdiri dari jenjang Sekolah Menengah Pertama (SMP) dan Sekolah Menengah Atas (SMA).",
+                "metode": "Kurikulum Nasional + Karakter Pesantren",
+                "icon": "fas fa-school"
+            },
+            {
+                "nama": "Ekstrakurikuler & Keterampilan",
+                "desc": "Pengembangan bakat seni hadrah al-banjari, seni baca Al-Qur'an (tilawah), muhadhoroh/khithobah 3 bahasa (Arab, Inggris, Indonesia), kepanduan, dan dasar komputer kewirausahaan santri.",
+                "metode": "Membangun Santri Kreatif & Berdaya Saing Mandiri",
+                "icon": "fas fa-star"
+            }
+        ],
+        "keorganisasian": [
+            {
+                "nama": "ISMA (Ikatan Santri Miftahul Arifin)",
+                "desc": "Organisasi induk santri yang menaungi seluruh aktivitas minat, bakat, keolahragaan, kepanduan, dan perhelatan peringatan hari besar Islam (PHBI).",
+                "icon": "fas fa-crown"
+            },
+            {
+                "nama": "Jam'iyyah Hadrah & Sholawat",
+                "desc": "Grup rebana & banjari santri yang aktif melantunkan qosidah madah nabawiyyah serta tampil dalam acara pengajian akbar dan safari maulid.",
+                "icon": "fas fa-drum"
+            },
+            {
+                "nama": "Lembaga Pers & Mading Santri",
+                "desc": "Media kreasi karya tulis sastra santri, buletin dakwah Jumat, majalah dinding asrama, dan dokumentasi kegiatan kepesantrenan.",
+                "icon": "fas fa-pen-nib"
+            }
+        ],
+        "wali": {
+            "jadwal": {
+                "hari": "Ahad (Minggu) Ke-2 & Ke-4 setiap bulan",
+                "jam": "Pukul 08.00 WIB s/d 16.30 WIB",
+                "lokasi": "Ruang Tamu / Balai Pertemuan Wali Santri (tidak diperkenankan masuk ke dalam area asrama/kamar santri)"
+            },
+            "tata_tertib": [
+                "Berbusana muslim/muslimah yang sopan dan menutup aurat secara sempurna.",
+                "Dilarang membawakan smartphone/HP, alat elektronik, atau perhiasan berlebih kepada santri.",
+                "Makanan yang dibawakan wajib halal, higienis, dan tidak berlebihan."
+            ],
+            "administrasi": [
+                "Pembayaran infaq syahriah (iuran bulanan) paling lambat tanggal 10 setiap bulan.",
+                "Tersedia layanan transfer bank resmi atas nama Bendahara Yayasan PP Miftahul Arifin.",
+                "Konfirmasi pembayaran dapat dilakukan via WhatsApp resmi bendahara pesantren."
+            ]
+        }
+    },
+    "berita": [
+        {
+            "id": 1,
+            "badge": "Agenda Utama",
+            "tanggal": "12 Rabi'ul Awwal • Peringatan Tahunan",
+            "judul": "Peringatan Maulid Nabi Muhammad SAW & Haul Masyayikh Miftahul Arifin",
+            "ringkasan": "Dihadiri oleh ribuan jamaah, santri, dan alumni dari berbagai penjuru dengan pembacaan Diba'iyyah dan tausiyah para habaib.",
+            "arabic": "احتفال المولد النبوي",
+            "foto": "images/berita-maulid.svg"
+        },
+        {
+            "id": 2,
+            "badge": "Pendaftaran",
+            "tanggal": "Penerimaan Santri Baru (PSB)",
+            "judul": "Pembukaan PSB Tahun Ajaran Baru Putra & Putri Gelombang 1",
+            "ringkasan": "Pendaftaran santri baru program Salafiyah, Diniyah, dan Tahfidzul Qur'an kini dapat dilakukan secara langsung di sekretariat atau online.",
+            "arabic": "تسجيل الطلاب الجدد",
+            "foto": "images/berita-psb.svg"
+        },
+        {
+            "id": 3,
+            "badge": "Akademik",
+            "tanggal": "Imtihan Diniyah",
+            "judul": "Ujian Lisan Sorogan Kitab Kuning & Wisuda Tahfidz Al-Qur'an",
+            "ringkasan": "Santri mengikuti evaluasi capaian hafalan nadzom Alfiyah, Fathul Qorib, serta wisuda juziyyah Al-Qur'an di Masjid Jami'.",
+            "arabic": "امتحان نهاية السنة",
+            "foto": "images/berita-sorogan.svg"
+        }
+    ],
+    "galeri": [
+        {
+            "id": 1,
+            "tipe": "foto",
+            "platform": "",
+            "judul": "Apel & Latihan Pramuka Santri Mifa",
+            "kategori": "Kegiatan",
+            "icon": "fas fa-campground",
+            "foto": "uploads/galeri/pramuka_santri.jpg",
+            "video_url": "",
+            "video_id": "",
+            "embed_url": ""
+        },
+        {
+            "id": 2,
+            "tipe": "video",
+            "platform": "youtube",
+            "judul": "Profil & Selayang Pandang PP Miftahul Arifin",
+            "kategori": "Kegiatan",
+            "icon": "fas fa-video",
+            "foto": "https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+            "video_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+            "video_id": "dQw4w9WgXcQ",
+            "embed_url": "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1"
+        },
+        {
+            "id": 3,
+            "tipe": "video",
+            "platform": "tiktok",
+            "judul": "Keseruan Pasukan Pramuka Santri Scout PRSIMIFA",
+            "kategori": "Seni & Tradisi",
+            "icon": "fab fa-tiktok",
+            "foto": "uploads/galeri/pramuka_santri.jpg",
+            "video_url": "https://www.tiktok.com/@scout.prsimifa",
+            "video_id": "",
+            "embed_url": "https://www.tiktok.com/@scout.prsimifa"
+        },
+        {
+            "id": 4,
+            "tipe": "video",
+            "platform": "instagram",
+            "judul": "Kajian Rutin Kitab & Sorogan Santri",
+            "kategori": "Pembelajaran",
+            "icon": "fab fa-instagram",
+            "foto": "",
+            "video_url": "https://www.instagram.com/reel/",
+            "video_id": "",
+            "embed_url": "https://www.instagram.com/"
+        },
+        {
+            "id": 5,
+            "tipe": "foto",
+            "platform": "",
+            "judul": "Gedung Asrama & Suasana Pesantren",
+            "kategori": "Fasilitas",
+            "icon": "fas fa-mosque",
+            "foto": "images/gedung-pesantren.jpg",
+            "video_url": "",
+            "video_id": "",
+            "embed_url": ""
+        }
+    ],
+    "admin_auth": {
+        "username": "admin",
+        "password": "admin123"
+    },
+    "prestasi": [
+        {
+            "id": 1,
+            "judul": "Juara 1 Kejuaraan Karate Antar Pelajar Se-Kabupaten",
+            "santri": "Ahmad Fauzan Syarif (Kelas IX SMP)",
+            "tingkat": "Tingkat Kabupaten Probolinggo",
+            "kategori": "Karate",
+            "tahun": "2024",
+            "foto": "images/ekskul-karate.svg",
+            "deskripsi": "Meraih Medali Emas Kategori Kumite Perorangan Putra dalam ajang Kejuaraan Pelajar Daerah."
+        },
+        {
+            "id": 2,
+            "judul": "Juara 1 Festival Seni Hadroh & Sholawat Tradisional",
+            "santri": "Tim Hadroh El-Mifa (Santri SMA / Aliyah)",
+            "tingkat": "Tingkat Provinsi Jawa Timur",
+            "kategori": "Seni Hadroh",
+            "tahun": "2024",
+            "foto": "images/ekskul-hadroh.svg",
+            "deskripsi": "Penampilan vokal dan aransemen pukulan rebana klasik terbaik dalam Festival Sholawat Jawa Timur."
+        },
+        {
+            "id": 3,
+            "judul": "Juara 2 Musabaqah Qira'atil Kutub (MQK) Fathul Qorib",
+            "santri": "Muhammad Bilal Ramadhan (Madin Wustho)",
+            "tingkat": "Tingkat Karesidenan",
+            "kategori": "Kitab Kuning / MQK",
+            "tahun": "2024",
+            "foto": "images/logo-madin.svg",
+            "deskripsi": "Penguasaan kaidah gramatika nahwu shorof dan kedalaman syarah fiqih matan Fathul Qorib."
+        },
+        {
+            "id": 4,
+            "judul": "Juara Harapan 1 Olimpiade Sains Terpadu & PAI",
+            "santri": "Aisyah Nabila Putri (Kelas VIII SMP)",
+            "tingkat": "Tingkat Kabupaten",
+            "kategori": "Akademik SMP",
+            "tahun": "2023",
+            "foto": "images/logo-smp.svg",
+            "deskripsi": "Kompetisi integrasi sains alam, logika matematika, dan pemahaman nilai-nilai keislaman."
+        }
+    ]
+}

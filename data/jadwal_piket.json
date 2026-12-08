@@ -1,0 +1,44 @@
+[
+    {
+        "hari": "Senin",
+        "petugas1": "Ustadz H. Sholehuddin, S.Pd.I",
+        "petugas2": "Ustadzah Siti Fatimah, S.Pd.",
+        "keterangan": "Piket Pagi - Siang (Gerbang Utama)"
+    },
+    {
+        "hari": "Selasa",
+        "petugas1": "Ustadz Dr. Zainal Fanani, M.Pd.",
+        "petugas2": "Ustadz Hasan Basri, S.Ud.",
+        "keterangan": "Piket Pagi - Siang (Gerbang Utama)"
+    },
+    {
+        "hari": "Rabu",
+        "petugas1": "Ustadz H. Sholehuddin, S.Pd.I",
+        "petugas2": "Ustadz Ahmad Fauzi, S.Kom.",
+        "keterangan": "Piket Pagi - Siang (Gerbang Utama)"
+    },
+    {
+        "hari": "Kamis",
+        "petugas1": "Ustadz Ahmad Fauzi, S.Kom.",
+        "petugas2": "Ustadzah Dra. Hj. Maryam",
+        "keterangan": "Piket Pagi - Siang (Gerbang Utama)"
+    },
+    {
+        "hari": "Jum'at",
+        "petugas1": "Ustadz Moch. Ridwan, M.Si.",
+        "petugas2": "Ustadz Mahmud Al-Hafidz",
+        "keterangan": "Piket Pagi - Jum'at (Gerbang Utama)"
+    },
+    {
+        "hari": "Sabtu",
+        "petugas1": "Ustadzah Siti Fatimah, S.Pd.",
+        "petugas2": "Ustadzah Nurul Hidayah, Lc.",
+        "keterangan": "Piket Pagi - Siang (Gerbang Utama)"
+    },
+    {
+        "hari": "Ahad",
+        "petugas1": "Ustadz Ahmad Fauzi, S.Kom.",
+        "petugas2": "",
+        "keterangan": "Piket Asrama & Kunjungan Wali"
+    }
+]

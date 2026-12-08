@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gradSrg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="350" fill="url(#gradSrg)"/>
+  <!-- Open Quran Book Silhouette -->
+  <path d="M220 180 C260 160 300 170 300 190 C300 170 340 160 380 180 L380 120 C340 100 300 110 300 130 C300 110 260 100 220 120 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <line x1="300" y1="130" x2="300" y2="190" stroke="#b45309" stroke-width="2"/>
+  <!-- Rehal / Quran Stand -->
+  <path d="M250 190 L350 240 M350 190 L250 240" stroke="#78350f" stroke-width="8" stroke-linecap="round"/>
+  <!-- Typography -->
+  <text x="300" y="275" font-family="sans-serif" font-size="20" font-weight="900" fill="#fde047" text-anchor="middle">IMTIHAN &amp; WISUDA TAHFIDZ</text>
+  <text x="300" y="305" font-family="sans-serif" font-size="12" fill="#a7f3d0" text-anchor="middle">Evaluasi Kitab Salaf &amp; Khotmil Qur'an</text>
+</svg>

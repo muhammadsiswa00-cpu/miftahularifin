@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gradPSB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="350" fill="url(#gradPSB)"/>
+  <!-- Decorative Card Elements -->
+  <rect x="50" y="40" width="500" height="270" rx="24" fill="#022c22" opacity="0.6" stroke="#34d399" stroke-width="2"/>
+  <circle cx="300" cy="130" r="50" fill="#10b981" opacity="0.2"/>
+  <!-- Graduation / Book Icon Silhouette -->
+  <path d="M250 140 L300 110 L350 140 L300 165 Z" fill="#fde047"/>
+  <path d="M265 150 L265 180 C265 195 335 195 335 180 L335 150" fill="none" stroke="#fde047" stroke-width="3"/>
+  <path d="M345 142 L345 190" stroke="#f59e0b" stroke-width="3"/>
+  <circle cx="345" cy="192" r="5" fill="#f59e0b"/>
+  <!-- Typography -->
+  <text x="300" y="235" font-family="sans-serif" font-size="22" font-weight="900" fill="#ffffff" text-anchor="middle">PENERIMAAN SANTRI BARU (PSB)</text>
+  <text x="300" y="265" font-family="sans-serif" font-size="14" font-weight="bold" fill="#facc15" text-anchor="middle">SMP, SMA &amp; MADRASAH DINIYAH TERPADU</text>
+  <text x="300" y="290" font-family="sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">Tahun Ajaran Baru • Putra &amp; Putri</text>
+</svg>

@@ -1,0 +1,15 @@
+# Konfigurasi Apache XAMPP untuk PP Miftahul Arifin
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /madin-mifa/
+</IfModule>
+
+# Caching & MIME types
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType text/css "access plus 1 week"
+    ExpiresByType application/javascript "access plus 1 week"
+</IfModule>

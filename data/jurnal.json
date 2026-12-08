@@ -1,0 +1,36 @@
+[
+    {
+        "id": 1,
+        "guru_username": "guru",
+        "guru_nama": "Ustadz H. Sholehuddin, S.Pd.I",
+        "tanggal": "2026-11-24",
+        "jenjang": "SMP",
+        "kelas": "SMP Kelas 7",
+        "mapel": "Pendidikan Agama Islam (PAI)",
+        "jam_ke": "1 - 2",
+        "materi": "Thaharah dan Praktik Wudhu Sesuai Kaidah Fiqih",
+        "catatan_kelas": "Santri sangat antusias, seluruh materi tersampaikan tuntas.",
+        "hadir": 28,
+        "sakit": 1,
+        "izin": 1,
+        "alpa": 0,
+        "status_pertemuan": "Selesai"
+    },
+    {
+        "id": "JR-20261125-01",
+        "guru_username": "guru",
+        "guru_nama": "Ustadz H. Sholehuddin, S.Pd.I",
+        "tanggal": "2026-11-25",
+        "jenjang": "SMP",
+        "kelas": "SMP Kelas 7",
+        "mapel": "Pendidikan Agama Islam (PAI)",
+        "jam_ke": "1 - 2 (07:30 - 09:00)",
+        "materi": "Hukum Bacaan Nun Mati & Tanwin (Idzhar & Idgham)",
+        "catatan_kelas": "Santri SMP Kelas 7 sangat aktif, materi praktik tajwid terlaksana dengan baik.",
+        "hadir": 2,
+        "sakit": 1,
+        "izin": 0,
+        "alpa": 0,
+        "status_pertemuan": "Selesai"
+    }
+]

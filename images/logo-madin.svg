@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="gradMadin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="50%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="gradGoldMadin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <filter id="glowMadin" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- 8-Point Islamic Star (Rub El Hizb) Base -->
+  <g transform="translate(100,100)" filter="url(#glowMadin)">
+    <rect x="-85" y="-85" width="170" height="170" rx="20" fill="url(#gradMadin)" stroke="url(#gradGoldMadin)" stroke-width="4.5"/>
+    <rect x="-85" y="-85" width="170" height="170" rx="20" fill="url(#gradMadin)" stroke="url(#gradGoldMadin)" stroke-width="4.5" transform="rotate(45)"/>
+  </g>
+
+  <!-- Inner Golden Ring -->
+  <circle cx="100" cy="100" r="70" fill="#03261c" stroke="url(#gradGoldMadin)" stroke-width="2"/>
+  <circle cx="100" cy="100" r="66" fill="none" stroke="#10b981" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- Top Crescent Moon & Star -->
+  <path d="M100,40 C108,40 114,45 116,52 C112,48 106,47 101,50 C96,53 93,59 95,65 C88,61 86,52 90,46 C93,42 96,40 100,40 Z" fill="url(#gradGoldMadin)"/>
+  <polygon points="108,48 110,52 114,52 111,54 112,58 108,55 104,58 105,54 102,52 106,52" fill="url(#gradGoldMadin)"/>
+
+  <!-- Holy Qur'an / Kitab Kuning on Rehal (X-Stand) -->
+  <!-- Rehal Stand -->
+  <path d="M78,118 L122,118 L114,128 L86,128 Z" fill="#78350f" stroke="url(#gradGoldMadin)" stroke-width="1"/>
+  <path d="M82,126 L68,142 L80,142 L94,126 Z" fill="#92400e"/>
+  <path d="M118,126 L132,142 L120,142 L106,126 Z" fill="#92400e"/>
+
+  <!-- Open Kitab -->
+  <path d="M100,75 C88,68 70,70 60,75 C60,98 70,108 100,115 C130,108 140,98 140,75 C130,70 112,68 100,75 Z" fill="#fef9c3" stroke="url(#gradGoldMadin)" stroke-width="2"/>
+  <path d="M100,77 L100,114" stroke="#047857" stroke-width="2"/>
+  
+  <!-- Arabic Script Graphic Texture on Pages -->
+  <path d="M68,82 C78,79 90,81 94,84" stroke="#047857" stroke-width="1.8" fill="none"/>
+  <path d="M68,89 C78,86 90,88 94,91" stroke="#047857" stroke-width="1.8" fill="none"/>
+  <path d="M68,96 C78,93 90,95 94,98" stroke="#047857" stroke-width="1.8" fill="none"/>
+  <path d="M132,82 C122,79 110,81 106,84" stroke="#047857" stroke-width="1.8" fill="none"/>
+  <path d="M132,89 C122,86 110,88 106,91" stroke="#047857" stroke-width="1.8" fill="none"/>
+  <path d="M132,96 C122,93 110,95 106,98" stroke="#047857" stroke-width="1.8" fill="none"/>
+
+  <!-- Badge Ribbon with MADIN -->
+  <rect x="48" y="146" width="104" height="24" rx="6" fill="url(#gradGoldMadin)" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="100" y="163" font-family="'Arial Black', Arial, sans-serif" font-size="13" font-weight="900" fill="#04261c" text-anchor="middle" letter-spacing="1">MADIN MIFA</text>
+
+  <!-- Top Arabic Calligraphy Stylized Subtitle -->
+  <text x="100" y="32" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="url(#gradGoldMadin)" text-anchor="middle" letter-spacing="1">MADRASAH DINIYAH</text>
+</svg>

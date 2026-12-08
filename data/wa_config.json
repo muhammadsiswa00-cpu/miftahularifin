@@ -1,0 +1,20 @@
+{
+    "provider": "gowa",
+    "token": "CM1q4dQpXD3A5D1RjVcR",
+    "api_token": "CM1q4dQpXD3A5D1RjVcR",
+    "gowa_url": "http:\/\/127.0.0.1:3000",
+    "gowa_user": "admin",
+    "gowa_pass": "admin123",
+    "gowa_device_id": "mifa jaya",
+    "auto_wa_rfid": "1",
+    "jeda_pulang_menit": 45,
+    "jam_masuk": "07:15",
+    "jam_pulang": "12:45",
+    "jam_masuk_batas": "07:15",
+    "jam_pulang_mulai": "13:30",
+    "jam_pulang_batas": "12:45",
+    "template_masuk": "Assalamu'alaikum Wr. Wb. Pemberitahuan kami dari PP Miftahul Arifin Patokan memberi tahu bahwa . Ananda *{NAMA}* (Kelas {KELAS}) telah MASUK\/TIBA di sekolahn pada pukul {WAKTU} WIB ({STATUS}). Terima kasih.",
+    "template_tidak_masuk": "Assalamu'alaikum Wr. Wb. Pemberitahuan PP Miftahul Arifin Patokan. Hingga saat ini Ananda *{NAMA}* (Kelas {KELAS}) tercatat TIDAK MASUK ({STATUS}). Mohon konfirmasinya. Terima kasih.",
+    "template_pulang": "Assalamu'alaikum Wr. Wb. Pemberitahuan Presensi PP Miftahul Arifin Patokan. Ananda *{NAMA}* (Kelas {KELAS}) telah PULANG meninggalkan pondok pada pukul {WAKTU} WIB. Mohon dipantau kepulangannya. Terima kasih.",
+    "template_pulang_telat": "Assalamu'alaikum Wr. Wb. Pemberitahuan Presensi PP Miftahul Arifin Patokan. Ananda *{NAMA}* (Kelas {KELAS}) tercatat PULANG TERLAMBAT pada pukul {WAKTU} WIB. Mohon dipantau kepulangannya. Terima kasih."
+}

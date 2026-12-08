@@ -1,0 +1,250 @@
+/* Custom Styling for Pondok Pesantren Miftahul Arifin Patokan */
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  --primary-emerald: #047857;
+  --dark-bg: #071a15;
+  --dark-surface: #0c2720;
+  --gold-accent: #f59e0b;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-arabic {
+  font-family: 'Amiri', 'Traditional Arabic', serif;
+}
+
+/* Islamic Geometric Background & Ambient Lighting */
+.hero-islamic-bg {
+  position: relative;
+  background-color: #071914;
+  background-image: 
+    radial-gradient(circle at 15% 30%, rgba(5, 150, 105, 0.28) 0%, transparent 45%),
+    radial-gradient(circle at 85% 60%, rgba(217, 119, 6, 0.16) 0%, transparent 40%),
+    radial-gradient(circle at 50% 10%, rgba(16, 185, 129, 0.18) 0%, transparent 50%),
+    url('../images/pattern.svg');
+  background-repeat: repeat;
+  background-size: auto, auto, auto, 120px 120px;
+}
+
+html:not(.dark) .hero-islamic-bg {
+  background-color: #f0fdf4;
+  background-image: 
+    radial-gradient(circle at 15% 30%, rgba(16, 185, 129, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 85% 60%, rgba(245, 158, 11, 0.1) 0%, transparent 40%),
+    url('../images/pattern.svg');
+}
+
+/* Glassmorphism Cards */
+.glass-panel {
+  background: rgba(11, 35, 28, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(52, 211, 153, 0.22);
+}
+
+html:not(.dark) .glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.06);
+}
+
+/* Prayer Active Highlight */
+.prayer-active {
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.28) 0%, rgba(5, 150, 105, 0.12) 100%) !important;
+  border-left: 3px solid #10b981 !important;
+  border-radius: 8px;
+  font-weight: 700;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.25);
+}
+
+/* Tab active / inactive */
+.tab-active {
+  background-color: #059669;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.35);
+}
+
+.tab-inactive {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #94a3b8;
+}
+
+html:not(.dark) .tab-inactive {
+  background-color: #e2e8f0;
+  color: #475569;
+}
+
+/* Floating animation */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+/* WhatsApp Pulse Button */
+@keyframes waPulse {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+  70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+.wa-pulse {
+  animation: waPulse 2s infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #071914;
+}
+::-webkit-scrollbar-thumb {
+  background: #047857;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
+
+/* =========================================================
+   HERO SECTION AESTHETIC VISUAL LAYERS
+   ========================================================= */
+
+/* 1. Ken Burns Effect (Slow Cinematic Zoom & Pan) */
+@keyframes kenBurnsHero {
+  0% {
+    transform: scale(1.05) translate(0%, 0%);
+  }
+  50% {
+    transform: scale(1.15) translate(-1.2%, -0.8%);
+  }
+  100% {
+    transform: scale(1.08) translate(1.2%, 0.8%);
+  }
+}
+
+.ken-burns-hero {
+  animation: kenBurnsHero 25s ease-in-out infinite alternate;
+  will-change: transform;
+  transform-origin: center center;
+}
+
+/* 3. Islamic Mandala Smooth Slow Rotation */
+@keyframes spinSlowMandala {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-mandala {
+  animation: spinSlowMandala 90s linear infinite;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+/* 4. Prayer Card Border Glow (Exact Dual-Tone Neon Emerald-Gold Glow matching reference photo 2) */
+.prayer-card-glow {
+  position: relative !important;
+  background: rgba(6, 26, 20, 0.84) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1.5px solid transparent !important;
+  border-radius: 1.5rem !important;
+  background-clip: padding-box, border-box !important;
+  background-origin: padding-box, border-box !important;
+  background-image: 
+    linear-gradient(rgba(6, 26, 20, 0.86), rgba(6, 26, 20, 0.86)), 
+    linear-gradient(135deg, #fbbf24 0%, #f59e0b 25%, #10b981 70%, #34d399 100%) !important;
+  box-shadow: 
+    0 18px 40px -10px rgba(0, 0, 0, 0.85),
+    -5px 0 20px -2px rgba(245, 158, 11, 0.45),
+    7px 0 25px -2px rgba(52, 211, 153, 0.65),
+    0 0 12px 1px rgba(52, 211, 153, 0.25) !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.prayer-card-glow:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 
+    0 22px 48px -10px rgba(0, 0, 0, 0.9),
+    -6px 0 25px -2px rgba(245, 158, 11, 0.55),
+    8px 0 30px -2px rgba(52, 211, 153, 0.8),
+    0 0 16px 2px rgba(52, 211, 153, 0.35) !important;
+}
+
+/* 5. Smooth Flowing Color Sheen on Crisp White Text (Shimmer Effect) */
+@keyframes smoothColorSweep {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Base style: Pure solid white with a gentle flowing colorful aurora (gold, emerald, cyan) */
+.flowing-white-title {
+  color: #ffffff !important;
+  font-weight: 900;
+  display: inline-block;
+  background: linear-gradient(
+    105deg,
+    #ffffff 0%,
+    #ffffff 28%,
+    #fef08a 40%,
+    #fbbf24 48%,
+    #34d399 56%,
+    #38bdf8 64%,
+    #ffffff 75%,
+    #ffffff 100%
+  );
+  background-size: 250% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: smoothColorSweep 6s ease-in-out infinite;
+}
+
+.flowing-white-headline {
+  color: #ffffff !important;
+  font-weight: 800;
+  display: inline-block;
+  background: linear-gradient(
+    105deg,
+    #ffffff 0%,
+    #ffffff 32%,
+    #fef08a 42%,
+    #f59e0b 49%,
+    #34d399 56%,
+    #38bdf8 63%,
+    #ffffff 73%,
+    #ffffff 100%
+  );
+  background-size: 250% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: smoothColorSweep 7s ease-in-out infinite;
+}
+
+/* Safe drop-shadow applied to wrapper so it never causes Chrome text-shadow transparency bugs */
+.hero-glow-wrap {
+  filter: drop-shadow(0 3px 14px rgba(0, 0, 0, 0.95)) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.9));
+}
+
+
+

@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "jenjang": "SMP",
+        "kelas": "SMP Kelas 7",
+        "hari": "Senin",
+        "jam_mulai": "07:30",
+        "jam_selesai": "09:00",
+        "mapel": "Pendidikan Agama Islam (PAI)",
+        "guru": "Ustadz H. Sholehuddin, S.Pd.I",
+        "ruang": "R. SMP 1"
+    },
+    {
+        "id": 2,
+        "jenjang": "SMP",
+        "kelas": "SMP Kelas 8",
+        "hari": "Senin",
+        "jam_mulai": "09:15",
+        "jam_selesai": "10:45",
+        "mapel": "Matematika & IPA",
+        "guru": "Ustadzah Siti Fatimah, S.Pd.",
+        "ruang": "R. SMP 2"
+    },
+    {
+        "id": 3,
+        "jenjang": "SMA",
+        "kelas": "SMA Kelas 10",
+        "hari": "Selasa",
+        "jam_mulai": "07:30",
+        "jam_selesai": "09:00",
+        "mapel": "Biologi & Sains Terpadu",
+        "guru": "Ustadz Dr. Zainal Fanani, M.Pd.",
+        "ruang": "Lab IPA"
+    },
+    {
+        "id": 4,
+        "jenjang": "Madin",
+        "kelas": "Ula A",
+        "hari": "Sabtu",
+        "jam_mulai": "14:00",
+        "jam_selesai": "15:30",
+        "mapel": "Mabadi Fiqih & Tajwid Pegon",
+        "guru": "Ustadz Hasan Basri, S.Ud.",
+        "ruang": "Aula Madin"
+    },
+    {
+        "id": 5,
+        "jenjang": "Madin",
+        "kelas": "Wustho A",
+        "hari": "Ahad",
+        "jam_mulai": "14:00",
+        "jam_selesai": "15:30",
+        "mapel": "Jurumiyyah & Fathul Qorib",
+        "guru": "Ustadz Mahmud Al-Hafidz",
+        "ruang": "Halaqah 2"
+    }
+]

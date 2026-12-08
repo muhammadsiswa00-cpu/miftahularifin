@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "santri_nis": "MIFA-2024-001",
+    "nama_santri": "Muhammad Rizky Fauzan",
+    "keperluan": "Acara Keluarga / Khitanan Adik",
+    "tgl_keluar": "2026-11-25 09:00",
+    "tgl_kembali": "2026-11-27 16:00",
+    "penjemput": "Ayah Kandung (H. Abdullah)",
+    "status": "Disetujui"
+  },
+  {
+    "id": 2,
+    "santri_nis": "MIFA-2023-015",
+    "nama_santri": "Fatimatus Zahra",
+    "keperluan": "Pemeriksaan Kesehatan / Dokter",
+    "tgl_keluar": "2026-11-24 10:00",
+    "tgl_kembali": "2026-11-24 16:00",
+    "penjemput": "Ibu Kandung",
+    "status": "Sedang Keluar"
+  }
+]

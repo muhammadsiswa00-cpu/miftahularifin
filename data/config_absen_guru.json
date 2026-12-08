@@ -1,0 +1,12 @@
+{
+    "lat_sekolah": -7.8164,
+    "lng_sekolah": 113.2081,
+    "radius_meter": 100,
+    "jam_masuk_guru": "07:00",
+    "jam_pulang_guru": "14:00",
+    "opsi_hari_kbm": "kalender_bulan",
+    "hari_libur": [
+        "Jumat",
+        "Ahad"
+    ]
+}

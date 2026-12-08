@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nama_gedung": "Gedung Asrama Al-Ghazali",
+    "tipe": "Putra",
+    "jumlah_kamar": 6,
+    "kapasitas": 60,
+    "terisi": 48,
+    "pembina": "Ustadz Hasan Basri"
+  },
+  {
+    "id": 2,
+    "nama_gedung": "Gedung Asrama Khadijah",
+    "tipe": "Putri",
+    "jumlah_kamar": 8,
+    "kapasitas": 80,
+    "terisi": 65,
+    "pembina": "Ustadzah Nurul Hidayah"
+  },
+  {
+    "id": 3,
+    "nama_gedung": "Gedung Asrama Al-Fath",
+    "tipe": "Putra",
+    "jumlah_kamar": 5,
+    "kapasitas": 50,
+    "terisi": 40,
+    "pembina": "Ustadz Zainuddin"
+  },
+  {
+    "id": 4,
+    "nama_gedung": "Gedung Asrama As-Salam",
+    "tipe": "Putra Senior",
+    "jumlah_kamar": 4,
+    "kapasitas": 40,
+    "terisi": 32,
+    "pembina": "Ustadz Abdul Malik"
+  }
+]
